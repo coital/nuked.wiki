@@ -1,1 +1,1 @@
-Welcome to the nuked wiki!
+Nuked is a lightweight and easy to use Discord selfbot (automation tool).
