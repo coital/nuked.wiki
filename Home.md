@@ -1,1 +1,3 @@
 Nuked is a lightweight and easy to use Discord selfbot (automation tool).
+
+View the [FAQ](https://github.com/coital/nuked/wiki/FAQ)
