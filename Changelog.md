@@ -5,3 +5,4 @@
 - Fixed issues where some commands would not delete the summoning message.
 - Added a new command: `logout`.
 - Improved features using the `rich` module.
+- Added [MOTD](https://github.com/coital/nuked/tree/main/motd) on the splash.
