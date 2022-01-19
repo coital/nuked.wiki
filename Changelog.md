@@ -1,3 +1,6 @@
+# v6.02
+- Fixed an issue with line spacing.
+
 # v6.01
 - Re-implemented automatic checking for updates.
 - Fixed an issue where the version wasn't updated on the client, causing an infinite "A new version is available" loop.
