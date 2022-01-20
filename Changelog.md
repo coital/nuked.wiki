@@ -1,5 +1,6 @@
 # v6.02
 - Fixed an issue with line spacing.
+- Fixed an issue with Nuked not correctly displaying the Python 3.10 message.
 
 # v6.01
 - Re-implemented automatic checking for updates.
