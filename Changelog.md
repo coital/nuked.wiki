@@ -1,4 +1,5 @@
-# v6.02
+# v6.02 & 6.03
+- Added a new command: `massdm`.
 - Fixed an issue with line spacing.
 - Fixed an issue with Nuked not correctly displaying the Python 3.10 message.
 - You can now log in with credentials.
