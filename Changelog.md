@@ -1,4 +1,5 @@
 # v6.02 & 6.03
+- Nuked now checks for updates on exit & launch.
 - Added a new command: `massdm`.
 - Fixed an issue with line spacing.
 - Fixed an issue with Nuked not correctly displaying the Python 3.10 message.
