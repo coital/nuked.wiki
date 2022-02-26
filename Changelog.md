@@ -1,4 +1,5 @@
 # v6.02 & 6.03
+- Nuked can now automatically update to the latest version - change "Auto Update" in config.json.
 - Nuked now checks for updates on exit & launch.
 - Added a new command: `massdm`.
 - Fixed an issue with line spacing.
