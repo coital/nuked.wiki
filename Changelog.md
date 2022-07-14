@@ -1,7 +1,7 @@
 # v6.04
 - Nuked can automatically detect Discord tokens.
 - Commands now send former embeds as texts.
-
+- Added an option to remove the "Loading cog.." message.
 # v6.02 & 6.03
 - Nuked can now automatically update to the latest version - change "Auto Update" in config.json.
 - Nuked now checks for updates on exit & launch.
