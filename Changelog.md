@@ -1,4 +1,6 @@
 # v6.04
+- Added a new command: `blacktea`.
+- Added a new command: `meme`.
 - Nuked can automatically detect Discord tokens.
 - Commands now send former [embeds as texts](https://github.com/coital/nuked/blob/main/modules/util.py#L234).
 - Added an option to remove the "Loading cog.." message.
