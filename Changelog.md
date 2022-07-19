@@ -1,3 +1,8 @@
+#v6.05
+- Fixed auto detection of Discord tokens.
+- Added new colors to the splash.
+- Fixed setup not using `log`.
+- Added colors to login setup.
 # v6.04
 - Added a new command: `blacktea`.
 - Added a new command: `meme`.
