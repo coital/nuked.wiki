@@ -1,4 +1,8 @@
-#v6.05
+# v6.06
+- Fixed Nuked not correctly working on non-Windows machines.
+- Blacktea is now more efficient.
+- Fixed Nuked console not correctly working on non-Windows machines.
+# v6.05
 - Fixed auto detection of Discord tokens.
 - Added new colors to the splash.
 - Fixed setup not using `log`.
